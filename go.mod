@@ -1,4 +1,5 @@
-module licensemanager/licensemanager-lib-common-go
+// module licensemanager/licensemanager-lib-common-go
+module github.com/joabssilveira/licensemanager-lib-common-go
 
 go 1.25.0
 

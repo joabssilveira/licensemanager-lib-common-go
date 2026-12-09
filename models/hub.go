@@ -1,6 +1,6 @@
 package lmmodels
 
-import dcmodels "datacenter/datacenter-lib-common-go/models"
+import dcmodels "github.com/joabssilveira/datacenter-lib-common-go/models"
 
 type HubSettingsLm dcmodels.HubSettings
 

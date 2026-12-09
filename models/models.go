@@ -1,7 +1,7 @@
 package lmmodels
 
 import (
-	dcmodels "datacenter/datacenter-lib-common-go/models"
+	dcmodels "github.com/joabssilveira/datacenter-lib-common-go/models"
 
 	"github.com/shopspring/decimal"
 )
