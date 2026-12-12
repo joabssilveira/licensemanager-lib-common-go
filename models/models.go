@@ -13,6 +13,8 @@ type LicenseProviderWebhook struct {
 }
 
 type LicenseProvider struct {
+	dcmodels.Model
+
 	Tags              string            `json:"tags,omitempty"`
 	WorkgroupUnitUuid string            `json:"workgroupUnitUuid"`       // Primary key one to one
 	WorkgroupUnit     interface{}       `json:"workgroupUnit,omitempty"` // Virtual master external datacenter (WorkgroupUnit)
@@ -82,6 +84,8 @@ var LicenseResourceMeasurementTypeOptions = map[LicenseResourceMeasurementType]R
 }
 
 type LicenseResource struct {
+	dcmodels.Model
+
 	Uuid                  string                         `json:"uuid"`
 	AliasID               string                         `json:"aliasId"`
 	Description           string                         `json:"description"`
@@ -108,6 +112,8 @@ const (
 )
 
 type LicenseDef struct {
+	dcmodels.Model
+
 	Uuid                          string                  `json:"uuid"`
 	Description                   string                  `json:"description"`
 	CycleTypeData                 LicenseDefCycleTypeData `json:"cycleTypeData"` // Subdoc
@@ -169,6 +175,8 @@ const (
 )
 
 type UserSubscription struct {
+	dcmodels.Model
+
 	Uuid string `json:"uuid"`
 
 	AgentUuid string             `json:"agentUuid"`
