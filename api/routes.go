@@ -15,6 +15,7 @@ const (
 	RouteUsersSubscriptionsFindLastActiveByOwnerAndResources    = "/users-subscriptions-find-last-active-by-owner-and-resources"
 	RouteUsersSubscriptionsFindLastActiveByInstanceAndResources = "/users-subscriptions-find-last-active-by-instance-and-resources"
 	RouteUsersSubscriptionsFindLastActiveByInstance             = "/users-subscriptions-find-last-active-by-instance"
+	RouteUsersSubscriptionsExpire                               = "/users-subscriptions-expire"
 	//
 	// RouteLicenseOwners = "/license-owners"
 )
