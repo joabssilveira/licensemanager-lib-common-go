@@ -5,8 +5,11 @@ const (
 	RouteExampleUnsecureRouteMethod = "./example-unsecure-method"
 	//
 	RouteLicenseProviders     = "/license-providers"
+	RouteLicenseProvidersId   = "/license-providers/{id}"
 	RouteLicenseResources     = "/license-resources"
+	RouteLicenseResourcesId   = "/license-resources/{id}"
 	RouteLicensesDef          = "/licenses-def"
+	RouteLicensesDefId        = "/licenses-def/{id}"
 	RouteUsersSubscriptions   = "/users-subscriptions"
 	RouteUsersSubscriptionsId = "/users-subscriptions/{id}"
 	//
@@ -16,6 +19,4 @@ const (
 	RouteUsersSubscriptionsFindLastActiveByInstanceAndResources = "/users-subscriptions-find-last-active-by-instance-and-resources"
 	RouteUsersSubscriptionsFindLastActiveByInstance             = "/users-subscriptions-find-last-active-by-instance"
 	RouteUsersSubscriptionsExpire                               = "/users-subscriptions-expire"
-	//
-	// RouteLicenseOwners = "/license-owners"
 )
