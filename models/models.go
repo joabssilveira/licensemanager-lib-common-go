@@ -25,6 +25,10 @@ type LicenseProvider struct {
 	Webhooks *[]LicenseProviderWebhook `json:"webhooks,omitempty"`
 }
 
+func (LicenseProvider) TableName() string {
+	return "lm.license_providers"
+}
+
 type LicenseCycleType int
 
 const (
@@ -97,6 +101,10 @@ type LicenseResource struct {
 	Provider     *LicenseProvider `json:"provider,omitempty"` // Virtual master
 }
 
+func (LicenseResource) TableName() string {
+	return "lm.license_resources"
+}
+
 // subdoc
 type LicenseDefResource struct {
 	ResourceAliasID string           `json:"resourceAliasId"`
@@ -127,6 +135,10 @@ type LicenseDef struct {
 
 	ProviderUuid string           `json:"providerUuid"`
 	Provider     *LicenseProvider `json:"provider,omitempty"` // Virtual master
+}
+
+func (LicenseDef) TableName() string {
+	return "lm.licenses_def"
 }
 
 type UserLicenseCycleTypeData struct {
@@ -196,6 +208,10 @@ type UserSubscription struct {
 
 	Status UserSubscriptionStatus `json:"status,omitempty"`
 	Tags   string                 `json:"tags,omitempty"`
+}
+
+func (UserSubscription) TableName() string {
+	return "lm.user_subscriptions"
 }
 
 func (s *UserSubscription) ToDcStatus() dcmodels.LicenseSubscriptionStatus {
